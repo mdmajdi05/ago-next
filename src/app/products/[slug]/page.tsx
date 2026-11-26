@@ -498,7 +498,9 @@ export default async function ProductPage({
               </div>
 
               <a
-                href="#request-quote"
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('sales@agoaviation.com')}&su=${encodeURIComponent(`Quote request for ${product.partNumber} - ${catalogueTitle}`)}&body=${encodeURIComponent(`Hello,\n\nI would like to request a quotation for the following part:\n\nPart Number: ${product.partNumber}\nProduct: ${catalogueTitle}\nBrand: ${product.brand}\nCategory: ${product.category}\n\nPlease share price, availability, and lead time.\n\nThanks.`)}`}
+                target="_blank"
+                rel="noreferrer"
                 className="mt-5 flex w-full items-center justify-center gap-3 rounded-xl bg-[#ffc45b] px-5 py-4 text-sm font-extrabold text-[#092b45] transition hover:bg-[#ffd17c]"
               >
                 Request a Quote

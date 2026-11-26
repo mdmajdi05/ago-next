@@ -58,10 +58,10 @@ export default function EnquiryForm({ product }: EnquiryFormProps) {
       return;
     }
 
-    const subject = `Parts Enquiry – ${data.partNumber} (${product.displayTitle})`;
-    const body =
-      `Name: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nCompany: ${data.company || 'N/A'}\nPart Number: ${data.partNumber}\nProduct: ${product.displayTitle}\nBrand: ${product.brand}\n\nMessage:\n${data.message}`;
-    window.location.href = `mailto:${siteConfig.email.sales}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const message =
+      `Parts Enquiry\n\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nCompany: ${data.company || 'N/A'}\nPart Number: ${data.partNumber}\nProduct: ${product.displayTitle}\nBrand: ${product.brand}\n\nMessage:\n${data.message}`;
+    const whatsappUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     setSubmitStatus('success');
   };
 
@@ -72,7 +72,7 @@ export default function EnquiryForm({ product }: EnquiryFormProps) {
           Enquiry ready to send
         </h3>
         <p className="mt-1 text-sm text-muted">
-          Your email client will open with the enquiry pre-filled for {product.displayTitle}.
+          WhatsApp will open with your enquiry details for {product.displayTitle}. Please send the message to complete it.
         </p>
         <Link
           href="/thank-you"
