@@ -211,7 +211,7 @@ export default function EnquiryForm({ product }: EnquiryFormProps) {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full bg-primary text-secondary font-semibold uppercase text-[16px] px-[55px] py-[13px] rounded-[20px_0px] hover:bg-secondary hover:text-primary transition-all duration-500 disabled:opacity-70 disabled:cursor-not-allowed"
+        className="w-full bg-primary text-secondary font-semibold uppercase text-[16px] px-[55px] py-[13px] rounded-[20px_0px] hover:bg-[#083252] hover:text-secondary transition-all duration-500 disabled:opacity-70 disabled:cursor-not-allowed"
       >
         {isSubmitting ? 'Sending…' : 'Send Enquiry'}
       </button>
