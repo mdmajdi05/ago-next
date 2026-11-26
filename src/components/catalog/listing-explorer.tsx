@@ -208,6 +208,7 @@ export function ListingExplorer({
   const [typedSearch, setTypedSearch] = useState(false);
   const [view, setView] = useState<'grid' | 'table'>('grid');
   const [favorites, setFavorites] = useState<string[]>([]);
+  const [openContactSlug, setOpenContactSlug] = useState<string | null>(null);
   const [expandedFacets, setExpandedFacets] = useState<Record<string, boolean>>(
     {},
   );
@@ -776,23 +777,34 @@ export function ListingExplorer({
                         >
                           View Details <ArrowRight size={14} />
                         </Link>
-                        <div className="flex w-full gap-2">
-                          <a
-                            href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
-                            className="flex flex-1 items-center justify-center gap-1 rounded-lg bg-[#062a43] py-2 text-[10px] font-bold text-white transition hover:bg-[#0b3a5b]"
-                            title="Open in your email app"
+                        <div className="relative w-full">
+                          <button
+                            type="button"
+                            onClick={() => setOpenContactSlug(openContactSlug === product.slug ? null : product.slug)}
+                            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#062a43] py-2 text-[11px] font-bold text-white transition hover:bg-[#0b3a5b]"
                           >
-                            Email
-                          </a>
-                          <a
-                            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('sales@agoaviation.com')}&su=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="flex flex-1 items-center justify-center gap-1 rounded-lg border border-[#062a43] py-2 text-[10px] font-bold text-[#062a43] transition hover:bg-[#f0f5fa]"
-                            title="Open in Gmail (web)"
-                          >
-                            Gmail
-                          </a>
+                            Contact ▾
+                          </button>
+                          {openContactSlug === product.slug && (
+                            <div className="absolute left-0 right-0 top-full z-20 mt-1 overflow-hidden rounded-lg border border-slate-200 bg-white shadow-lg">
+                              <a
+                                href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
+                                className="block px-3 py-2 text-[11px] font-semibold text-[#09233b] hover:bg-slate-50"
+                                onClick={() => setOpenContactSlug(null)}
+                              >
+                                Email App
+                              </a>
+                              <a
+                                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('sales@agoaviation.com')}&su=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="block px-3 py-2 text-[11px] font-semibold text-[#09233b] hover:bg-slate-50"
+                                onClick={() => setOpenContactSlug(null)}
+                              >
+                                Gmail (Web)
+                              </a>
+                            </div>
+                          )}
                         </div>
                       </div>
                     </div>

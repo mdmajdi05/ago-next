@@ -9,6 +9,7 @@ import { cn } from '@/lib/utils';
 import { Product, ProductFilters } from '@/types/product';
 import { CatalogFilters } from '@/components/products/catalog-filters';
 import { SourcingFallback } from '@/components/products/sourcing-fallback';
+import { ProductContactButton } from '@/components/products/ProductContactButton';
 import {
   breadcrumbSchema,
   buildPageMetadata,
@@ -536,22 +537,7 @@ export default async function ProductsPage({
                         >
                           View Details
                         </Link>
-                        <a
-                          href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.displayTitle}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.displayTitle}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
-                          className="flex-1 whitespace-nowrap rounded-[7px] border border-[#062a43] px-1 py-2 text-center text-[9px] font-bold text-[#062a43]"
-                          title="Open in your email app"
-                        >
-                          Email
-                        </a>
-                        <a
-                          href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('sales@agoaviation.com')}&su=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.displayTitle}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.displayTitle}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="flex-1 whitespace-nowrap rounded-[7px] border border-[#e8a928] bg-[#fff8eb] px-1 py-2 text-center text-[9px] font-bold text-[#925500]"
-                          title="Open in Gmail (web)"
-                        >
-                          Gmail
-                        </a>
+                        <ProductContactButton partNumber={product.partNumber} title={product.displayTitle} />
                       </div>
                     </div>
                   </div>
