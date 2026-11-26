@@ -158,7 +158,7 @@ export function BlogExplorer({ posts }: { posts: BlogPostItem[] }) {
           <button
             type="button"
             onClick={resetFilters}
-            className="mt-6 inline-flex items-center justify-center gap-2 rounded-[20px_0px] bg-primary px-6 py-3 text-sm font-semibold text-secondary transition-colors duration-200 hover:bg-secondary hover:text-primary"
+            className="mt-6 inline-flex items-center justify-center gap-2 rounded-[20px_0px] bg-primary px-6 py-3 text-sm font-semibold text-secondary transition-colors duration-200 hover:bg-[#083252] hover:text-secondary"
           >
             Clear filters
           </button>

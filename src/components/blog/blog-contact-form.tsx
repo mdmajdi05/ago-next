@@ -131,7 +131,7 @@ export function BlogContactForm({ articleTitle }: BlogContactFormProps) {
 
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center gap-2 rounded-[16px_0px] bg-primary px-4 py-2.5 text-sm font-semibold text-secondary transition-colors hover:bg-secondary hover:text-primary"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-[16px_0px] bg-primary px-4 py-2.5 text-sm font-semibold text-secondary transition-colors hover:bg-[#083252] hover:text-secondary"
       >
         <i className="fa-solid fa-paper-plane" aria-hidden="true" />
         Send enquiry

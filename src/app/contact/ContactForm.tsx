@@ -99,7 +99,7 @@ export function ContactForm({ brands }: ContactFormProps) {
           <button
             type="button"
             onClick={resetForm}
-            className="inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold uppercase text-[16px] px-[55px] py-[13px] rounded-[20px_0px] hover:bg-secondary hover:text-primary transition-all duration-500"
+            className="inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold uppercase text-[16px] px-[55px] py-[13px] rounded-[20px_0px] hover:bg-[#083252] hover:text-secondary transition-all duration-500"
           >
             <i className="fa-solid fa-paper-plane"></i> Send another message
           </button>
@@ -249,7 +249,7 @@ export function ContactForm({ brands }: ContactFormProps) {
         <button
           type="submit"
           disabled={status === 'submitting'}
-          className="w-full inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold uppercase text-[16px] px-[55px] py-[13px] rounded-[20px_0px] hover:bg-secondary hover:text-primary transition-all duration-500 disabled:opacity-70 disabled:cursor-not-allowed"
+          className="w-full inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold uppercase text-[16px] px-[55px] py-[13px] rounded-[20px_0px] hover:bg-[#083252] hover:text-secondary transition-all duration-500 disabled:opacity-70 disabled:cursor-not-allowed"
         >
           {status === 'submitting' ? (
             <>

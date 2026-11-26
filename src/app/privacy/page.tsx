@@ -6,7 +6,7 @@ import { buildPageMetadata } from '@/lib/seo';
 const agoContainer = 'max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8';
 
 const primaryBtn =
-  'inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold px-6 py-3 rounded-[20px_0px] hover:bg-secondary hover:text-primary transition-colors duration-200 whitespace-nowrap';
+  'inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold px-6 py-3 rounded-[20px_0px] hover:bg-[#083252] hover:text-secondary transition-colors duration-200 whitespace-nowrap';
 
 interface ProseBlock {
   heading?: string;

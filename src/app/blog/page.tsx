@@ -55,7 +55,7 @@ export const metadata: Metadata = buildPageMetadata({
 
 export default function BlogPage() {
   const primaryBtn =
-    'inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold px-6 py-3 rounded-[20px_0px] hover:bg-secondary hover:text-primary transition-colors duration-200 whitespace-nowrap';
+    'inline-flex items-center justify-center gap-2 bg-primary text-secondary font-semibold px-6 py-3 rounded-[20px_0px] hover:bg-[#083252] hover:text-secondary transition-colors duration-200 whitespace-nowrap';
 
   const schema = [
     breadcrumbSchema([
