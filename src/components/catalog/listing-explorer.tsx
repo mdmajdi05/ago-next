@@ -776,12 +776,24 @@ export function ListingExplorer({
                         >
                           View Details <ArrowRight size={14} />
                         </Link>
-                        <a
-                          href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
-                          className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#062a43] py-2 text-[11px] font-bold text-white transition hover:bg-[#0b3a5b]"
-                        >
-                          Contact
-                        </a>
+                        <div className="flex w-full gap-2">
+                          <a
+                            href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
+                            className="flex flex-1 items-center justify-center gap-1 rounded-lg bg-[#062a43] py-2 text-[10px] font-bold text-white transition hover:bg-[#0b3a5b]"
+                            title="Open in your email app"
+                          >
+                            Email
+                          </a>
+                          <a
+                            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('sales@agoaviation.com')}&su=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="flex flex-1 items-center justify-center gap-1 rounded-lg border border-[#062a43] py-2 text-[10px] font-bold text-[#062a43] transition hover:bg-[#f0f5fa]"
+                            title="Open in Gmail (web)"
+                          >
+                            Gmail
+                          </a>
+                        </div>
                       </div>
                     </div>
                   </article>
