@@ -15,7 +15,7 @@ export const siteConfig = {
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "917011123269",
 
   email: {
-    sales: "sale@agoaviation.com",
+    sales: "sales@agoaviation.com",
     contact: "contactus@agoaviation.com",
     support: "support@agoaviation.com",
   },

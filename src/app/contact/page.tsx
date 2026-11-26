@@ -9,7 +9,7 @@ import { buildPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Contact AGO Aviation – Spare Parts Quotes & Support',
   description:
-    'Contact AGO Aviation for gas turbine and industrial spare parts. Email sale@agoaviation.com, call +91 7011123269 or send your part number for availability, lead time and pricing.',
+    'Contact AGO Aviation for gas turbine and industrial spare parts. Email sales@agoaviation.com, call +91 7011123269 or send your part number for availability, lead time and pricing.',
   path: '/contact',
   keywords: [
     'contact AGO Aviation',
@@ -32,14 +32,20 @@ const contactCards = [
   },
   {
     icon: 'fa-solid fa-envelope',
-    title: 'Sales & quotations',
-    text: 'Quotes, availability and lead times',
+    title: 'Sales',
+    text: `${siteConfig.email.sales} — Quotes, availability and lead times`,
     href: `mailto:${siteConfig.email.sales}`,
   },
   {
     icon: 'fa-solid fa-envelope',
-    title: 'Support desk',
-    text: 'Technical follow-up, shipping and documentation',
+    title: 'Contact Us',
+    text: `${siteConfig.email.contact} — General enquiries`,
+    href: `mailto:${siteConfig.email.contact}`,
+  },
+  {
+    icon: 'fa-solid fa-envelope',
+    title: 'Support',
+    text: `${siteConfig.email.support} — Technical follow-up, shipping and docs`,
     href: `mailto:${siteConfig.email.support}`,
   },
   {

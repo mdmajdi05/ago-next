@@ -34,8 +34,8 @@ const contactRows = [
     isAddress: true,
   },
   { icon: 'fa-solid fa-phone', href: 'tel:7011123269', text: '+91 7011123269' },
-  { icon: 'fa-solid fa-envelope', href: 'mailto:sale@agoaviation.com', text: 'Mail - sale@agoaviation.com' },
-  { icon: 'fa-solid fa-envelope', href: 'mailto:sale@agoaviation.com', text: 'Mail - sale@agoaviation.com' },
+  { icon: 'fa-solid fa-envelope', href: 'mailto:sales@agoaviation.com', text: 'Mail - sales@agoaviation.com' },
+  { icon: 'fa-solid fa-envelope', href: 'mailto:contactus@agoaviation.com', text: 'Mail - contactus@agoaviation.com' },
   { icon: 'fa-solid fa-envelope', href: 'mailto:support@agoaviation.com', text: 'Mail - support@agoaviation.com' },
 ];
 

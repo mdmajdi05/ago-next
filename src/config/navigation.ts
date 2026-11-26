@@ -115,7 +115,7 @@ export const navigationConfig: NavigationConfig = {
   },
 
   topBarNav: {
-    email: "sale@agoaviation.com",
+    email: "sales@agoaviation.com",
     phone: "+91 7011123269",
   },
 };

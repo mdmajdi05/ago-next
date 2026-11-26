@@ -117,7 +117,7 @@ function productImage(product: Product) {
 }
 
 function quoteHref(part: string) {
-  return `mailto:sale@agoaviation.com?subject=${encodeURIComponent(
+  return `mailto:sales@agoaviation.com?subject=${encodeURIComponent(
     `Quotation request for ${part}`
   )}`;
 }
@@ -522,19 +522,27 @@ export default async function ProductsPage({
                       ● Quote on Request
                     </span>
 
-                    <div className="flex gap-1.5 max-[760px]:flex-col">
+                    <div className="flex flex-col gap-1.5">
                       <a
                         href={quoteHref(product.partNumber)}
-                        className="flex-1 whitespace-nowrap rounded-[7px] bg-[#062a43] px-1.5 py-2.5 text-center text-[10px] font-bold text-white"
+                        className="w-full whitespace-nowrap rounded-[7px] bg-[#062a43] px-1.5 py-2.5 text-center text-[10px] font-bold text-white"
                       >
                         Request a Quote
                       </a>
-                      <Link
-                        href={`/products/${product.slug}`}
-                        className="flex-1 whitespace-nowrap rounded-[7px] border border-[#28445a] px-1.5 py-2.5 text-center text-[10px] font-bold"
-                      >
-                        View Details
-                      </Link>
+                      <div className="flex gap-1.5 max-[760px]:flex-col">
+                        <Link
+                          href={`/products/${product.slug}`}
+                          className="flex-1 whitespace-nowrap rounded-[7px] border border-[#28445a] px-1.5 py-2.5 text-center text-[10px] font-bold"
+                        >
+                          View Details
+                        </Link>
+                        <a
+                          href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.displayTitle}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.displayTitle}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
+                          className="flex-1 whitespace-nowrap rounded-[7px] border border-[#e8a928] bg-[#fff8eb] px-1.5 py-2.5 text-center text-[10px] font-bold text-[#925500]"
+                        >
+                          Contact
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -681,7 +689,7 @@ export default async function ProductsPage({
             </p>
 
             <a
-              href="mailto:sale@agoaviation.com?subject=Parts%20Requirement"
+              href="mailto:sales@agoaviation.com?subject=Parts%20Requirement"
               className="flex items-center justify-center gap-2 rounded-[10px] bg-[#ffc354] px-2.5 py-3.5 text-[13px] font-extrabold text-[#09233b]"
             >
               ✉ &nbsp; Send Your Requirement <b className="ml-auto">→</b>

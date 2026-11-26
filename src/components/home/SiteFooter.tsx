@@ -110,8 +110,8 @@ export default function SiteFooter() {
 <span>
 <i className="fa-solid fa-envelope"></i>
 </span>
-<a href="mailto:sale@agoaviation.com">Mail
-                                    - sale@agoaviation.com
+<a href="mailto:sales@agoaviation.com">Mail
+                                    - sales@agoaviation.com
 
 
                                 </a>
@@ -120,8 +120,8 @@ export default function SiteFooter() {
 <span>
 <i className="fa-solid fa-envelope"></i>
 </span>
-<a href="mailto:sale@agoaviation.com">Mail
-                                    - sale@agoaviation.com
+<a href="mailto:contactus@agoaviation.com">Mail
+                                    - contactus@agoaviation.com
 
 
                                 </a>

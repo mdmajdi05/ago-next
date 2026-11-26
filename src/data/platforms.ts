@@ -105,7 +105,7 @@ export const platforms: Platform[] = [
       {
         question: 'How do I request a Frame 5 spare part quote?',
         answer:
-          'Send the part number, quantity, unit model and destination to sale@agoaviation.com. If the original number is unreadable, send a photograph and nameplate details and we will help identify it.',
+          'Send the part number, quantity, unit model and destination to sales@agoaviation.com. If the original number is unreadable, send a photograph and nameplate details and we will help identify it.',
       },
     ],
     keywords: [
@@ -270,7 +270,7 @@ export const platforms: Platform[] = [
       {
         question: 'How do I start a Frame 9 spare parts enquiry?',
         answer:
-          'Email the part number, quantity, unit model and destination to sale@agoaviation.com. Include photographs or drawings where the number is damaged or superseded.',
+          'Email the part number, quantity, unit model and destination to sales@agoaviation.com. Include photographs or drawings where the number is damaged or superseded.',
       },
     ],
     keywords: [
@@ -490,7 +490,7 @@ export const platforms: Platform[] = [
       {
         question: 'What is the fastest way to get an LM1600 quote?',
         answer:
-          'Email the part number, quantity and destination to sale@agoaviation.com. Include photographs if the reference is unclear, and our team will respond with the next steps.',
+          'Email the part number, quantity and destination to sales@agoaviation.com. Include photographs if the reference is unclear, and our team will respond with the next steps.',
       },
     ],
     keywords: [
@@ -710,7 +710,7 @@ export const platforms: Platform[] = [
       {
         question: 'How do I request a GT26 quote?',
         answer:
-          'Send the part number, stage, quantity and destination to sale@agoaviation.com. Include drawings or photographs where the reference is unclear.',
+          'Send the part number, stage, quantity and destination to sales@agoaviation.com. Include drawings or photographs where the reference is unclear.',
       },
     ],
     keywords: [
@@ -765,7 +765,7 @@ export const platforms: Platform[] = [
       {
         question: 'How do I start an SGT-400 enquiry?',
         answer:
-          'Email the part number, package model, quantity and destination to sale@agoaviation.com and our team will confirm the next steps.',
+          'Email the part number, package model, quantity and destination to sales@agoaviation.com and our team will confirm the next steps.',
       },
     ],
     keywords: [
@@ -1040,7 +1040,7 @@ export const platforms: Platform[] = [
       {
         question: 'How do I request a Solar Turbines quote?',
         answer:
-          'Send the part number, package model, quantity and destination to sale@agoaviation.com and our team will confirm availability and documentation.',
+          'Send the part number, package model, quantity and destination to sales@agoaviation.com and our team will confirm availability and documentation.',
       },
     ],
     keywords: [

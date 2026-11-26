@@ -20,7 +20,7 @@ export default function CTABanner() {
 <a href="/contact">
 <button className="primary-btn" type="button">Request a Quote</button>
 </a>
-<a className="cta-call" href="mailto:sale@agoaviation.com"><i className="fa-solid fa-envelope"></i> sale@agoaviation.com</a>
+<a className="cta-call" href="mailto:sales@agoaviation.com"><i className="fa-solid fa-envelope"></i> sales@agoaviation.com</a>
 <a className="cta-call" href="tel:+917011123269"><i className="fa-solid fa-phone"></i> +91 7011123269</a>
 </div>
 </div>

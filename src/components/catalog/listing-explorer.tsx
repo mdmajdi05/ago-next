@@ -108,7 +108,7 @@ function slugify(value: string) {
 }
 
 function quoteHref(part: string) {
-  return `mailto:sale@agoaviation.com?subject=${encodeURIComponent(
+  return `mailto:sales@agoaviation.com?subject=${encodeURIComponent(
     `Quotation request for ${part}`,
   )}`;
 }
@@ -769,12 +769,20 @@ export function ListingExplorer({
                         <CheckCircle2 size={13} className="text-green-600" />
                         Available on request
                       </div>
-                      <Link
-                        href={`/products/${product.slug}`}
-                        className="mt-3 flex w-full items-center justify-center gap-2 rounded-lg border border-blue-600 py-2 text-[11px] font-bold text-blue-700 transition hover:border-orange-400 hover:bg-orange-400 hover:text-[#092d50]"
-                      >
-                        View Details <ArrowRight size={14} />
-                      </Link>
+                      <div className="mt-3 flex w-full flex-col gap-2">
+                        <Link
+                          href={`/products/${product.slug}`}
+                          className="flex w-full items-center justify-center gap-2 rounded-lg border border-blue-600 py-2 text-[11px] font-bold text-blue-700 transition hover:border-orange-400 hover:bg-orange-400 hover:text-[#092d50]"
+                        >
+                          View Details <ArrowRight size={14} />
+                        </Link>
+                        <a
+                          href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(`Enquiry about ${product.partNumber} - ${product.title}`)}&body=${encodeURIComponent(`Hello,\n\nI am interested in the following product:\n\nPart Number: ${product.partNumber}\nProduct: ${product.title}\n\nPlease share availability, lead time, and pricing.\n\nThanks.`)}`}
+                          className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#062a43] py-2 text-[11px] font-bold text-white transition hover:bg-[#0b3a5b]"
+                        >
+                          Contact
+                        </a>
+                      </div>
                     </div>
                   </article>
                 ))}

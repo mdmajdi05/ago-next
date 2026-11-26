@@ -14,9 +14,9 @@ export default function Topbar() {
 <div className="top-contact-link">
 <ul>
 <li>
-<a href="mailto:sale@agoaviation.com">
+<a href="mailto:sales@agoaviation.com">
 <i className="fa-solid fa-envelope"></i>
-                                    Mail - sale@agoaviation.com</a>
+                                    Mail - sales@agoaviation.com</a>
 </li>
 <li>
 <a href="tel:+91 7011123269">

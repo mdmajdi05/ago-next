@@ -310,7 +310,7 @@ export default function Home() {
 //           <div className="cta-banner-actions">
 //             <a href="/contact" className="cta-banner-button">Request a Quote</a>
 //             <div className="cta-banner-links">
-//               <a href="mailto:sale@agoaviation.com"><i className="fa-solid fa-envelope" /> sale@agoaviation.com</a>
+//               <a href="mailto:sales@agoaviation.com"><i className="fa-solid fa-envelope" /> sales@agoaviation.com</a>
 //               <a href="tel:+917011123269"><i className="fa-solid fa-phone" /> +91 7011123269</a>
 //             </div>
 //           </div>
@@ -361,7 +361,7 @@ export default function Home() {
 //                   <span className="contact-info-icon"><i className="fa-solid fa-envelope" /></span>
 //                   <div>
 //                     <h4>Email</h4>
-//                     <a href="mailto:sale@agoaviation.com">sale@agoaviation.com</a>
+//                     <a href="mailto:sales@agoaviation.com">sales@agoaviation.com</a>
 //                     <span>Quotes, lead times and availability</span>
 //                   </div>
 //                 </div>

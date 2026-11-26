@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import { siteConfig } from '@/config/site';
 
 const PHONE = '+917011123269';
-const EMAIL = 'sale@agoaviation.com';
+const EMAIL = 'sales@agoaviation.com';
 const WHATSAPP_URL = `https://wa.me/${siteConfig.whatsappNumber}`;
 
 export function FloatBar() {

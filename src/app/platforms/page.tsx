@@ -100,7 +100,7 @@ export default function PlatformsPage() {
               Search the catalogue →
             </Link>
             <a
-              href="mailto:sale@agoaviation.com?subject=Platform%20parts%20enquiry"
+              href="mailto:sales@agoaviation\.com?subject=Platform%20parts%20enquiry"
               className="rounded-lg border border-white/40 px-5 py-3 text-sm font-bold text-white"
             >
               Send a part number
@@ -173,7 +173,7 @@ export default function PlatformsPage() {
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
-                  href="mailto:sale@agoaviation.com?subject=Platform%20identification"
+                  href="mailto:sales@agoaviation\.com?subject=Platform%20identification"
                   className="rounded-lg bg-[#062a43] px-5 py-3 text-sm font-extrabold text-white"
                 >
                   ✉ Email our team

@@ -140,7 +140,7 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href={`mailto:sale@agoaviation.com?subject=${encodeURIComponent(
+              href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(
                 `${platform.shortName} spare parts enquiry`
               )}`}
               className="rounded-lg bg-[#ffc354] px-5 py-3 text-sm font-extrabold text-[#09233b]"
@@ -244,12 +244,12 @@ export default async function PlatformPage({ params }: PlatformPageProps) {
                 unreadable, send a photograph and nameplate details.
               </p>
               <a
-                href={`mailto:sale@agoaviation.com?subject=${encodeURIComponent(
+                href={`mailto:sales@agoaviation.com?subject=${encodeURIComponent(
                   `${platform.shortName} part number`
                 )}`}
                 className="mt-4 block rounded-lg bg-[#ffc354] px-4 py-3 text-center text-sm font-extrabold text-[#09233b]"
               >
-                sale@agoaviation.com
+                sales@agoaviation.com
               </a>
               <a
                 href="https://wa.me/917011123269"
