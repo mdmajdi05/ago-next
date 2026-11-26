@@ -15,35 +15,56 @@ export function ProductContactButton({ partNumber, title }: Props) {
   const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('sales@agoaviation.com')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
   return (
-    <div className="relative flex-1">
+    <>
       <button
         type="button"
-        onClick={() => setOpen((v) => !v)}
+        onClick={() => setOpen(true)}
         className="w-full whitespace-nowrap rounded-[7px] border border-[#062a43] px-1 py-2 text-center text-[9px] font-bold text-[#062a43]"
         title="Contact options"
       >
-        Contact ▾
+        Contact
       </button>
       {open && (
-        <div className="absolute left-0 right-0 top-full z-20 mt-1 overflow-hidden rounded-[7px] border border-slate-200 bg-white shadow-lg">
-          <a
-            href={mailto}
-            className="block px-3 py-2 text-[10px] font-semibold text-[#09233b] hover:bg-slate-50"
-            onClick={() => setOpen(false)}
+        <div
+          className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/40 p-4"
+          onClick={() => setOpen(false)}
+          role="dialog"
+          aria-modal="true"
+        >
+          <div
+            className="w-full max-w-sm rounded-lg bg-white p-5 shadow-xl"
+            onClick={(e) => e.stopPropagation()}
           >
-            Email App
-          </a>
-          <a
-            href={gmail}
-            target="_blank"
-            rel="noreferrer"
-            className="block px-3 py-2 text-[10px] font-semibold text-[#09233b] hover:bg-slate-50"
-            onClick={() => setOpen(false)}
-          >
-            Gmail (Web)
-          </a>
+            <h3 className="text-base font-bold text-[#09233b]">Contact us about this product</h3>
+            <p className="mt-1 text-xs text-slate-600">Choose how you want to open your email:</p>
+            <div className="mt-4 flex flex-col gap-2">
+              <a
+                href={mailto}
+                className="flex items-center justify-center rounded-lg bg-[#062a43] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#0b3a5b]"
+                onClick={() => setOpen(false)}
+              >
+                Email App (default)
+              </a>
+              <a
+                href={gmail}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-center rounded-lg border border-[#062a43] px-4 py-2.5 text-sm font-semibold text-[#062a43] hover:bg-[#f0f5fa]"
+                onClick={() => setOpen(false)}
+              >
+                Gmail (Web)
+              </a>
+            </div>
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              className="mt-4 w-full text-center text-xs font-medium text-slate-500 hover:text-slate-700"
+            >
+              Cancel
+            </button>
+          </div>
         </div>
       )}
-    </div>
+    </>
   );
 }
