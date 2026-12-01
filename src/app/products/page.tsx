@@ -117,12 +117,6 @@ function productImage(product: Product) {
   return A + (PRODUCT_IMAGES[product.category] || 'product-turbine-blade.jpg');
 }
 
-function quoteHref(part: string) {
-  return `mailto:sales@agoaviation.com?subject=${encodeURIComponent(
-    `Quotation request for ${part}`
-  )}`;
-}
-
 /** Word-boundary normalisation so "GE 123" matches GE but "gearbox" does not. */
 function normalizeText(value: string) {
   return ` ${value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
@@ -523,22 +517,14 @@ export default async function ProductsPage({
                       ● Quote on Request
                     </span>
 
-                    <div className="flex flex-col gap-1.5">
-                      <a
-                        href={quoteHref(product.partNumber)}
-                        className="w-full whitespace-nowrap rounded-[7px] bg-[#062a43] px-1.5 py-2.5 text-center text-[10px] font-bold text-white"
+                    <div className="flex gap-1.5 max-[760px]:flex-col">
+                      <Link
+                        href={`/products/${product.slug}`}
+                        className="flex-1 whitespace-nowrap rounded-[7px] border border-[#28445a] px-1.5 py-2.5 text-center text-[10px] font-bold"
                       >
-                        Request a Quote
-                      </a>
-                      <div className="flex gap-1.5 max-[760px]:flex-col">
-                        <Link
-                          href={`/products/${product.slug}`}
-                          className="flex-1 whitespace-nowrap rounded-[7px] border border-[#28445a] px-1.5 py-2.5 text-center text-[10px] font-bold"
-                        >
-                          View Details
-                        </Link>
-                        <ProductContactButton partNumber={product.partNumber} title={product.displayTitle} />
-                      </div>
+                        View Details
+                      </Link>
+                      <ProductContactButton partNumber={product.partNumber} title={product.displayTitle} />
                     </div>
                   </div>
                 </article>

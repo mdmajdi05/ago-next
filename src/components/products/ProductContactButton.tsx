@@ -19,7 +19,7 @@ export function ProductContactButton({ partNumber, title }: Props) {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="w-full whitespace-nowrap rounded-[7px] border border-[#062a43] px-1 py-2 text-center text-[9px] font-bold text-[#062a43] hover:bg-[#f0f5fa] transition"
+        className="flex-1 whitespace-nowrap rounded-[7px] bg-[#062a43] px-1.5 py-2.5 text-center text-[10px] font-bold text-white transition hover:bg-[#0b3a5b]"
         title="Contact options"
       >
         Contact
